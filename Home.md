@@ -1,5 +1,5 @@
 Welcome to the ECE_411 wiki!
-Team Members: 
+Team Members:  
 Brian Dunn
 dunn3@pdx.edu
 503-332-3618
