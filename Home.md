@@ -25,6 +25,14 @@ kpinenut@gmail.com
 
 [Project Decision Matrix](https://github.com/Brian1273/ECE_411/blob/master/Homework/DecisionMatrixTemplate_ECE411.xlsx)
 
+Progression:
+
+Proto_01
+![Proto_01](https://github.com/Brian1273/ECE_411/blob/master/Project_Metronome/Images/Progress_Images/proto_01.jpg)
+
+
+
+
 Final Schematic Image:
 ![Schematic Image](https://github.com/Brian1273/ECE_411/blob/master/Project_Metronome/Schematics/MetroKnome%20Schematic.png)
 
