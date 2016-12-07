@@ -17,14 +17,7 @@ kpinenut@gmail.com
 
 ---
 
-[Homework_2](https://github.com/Brian1273/ECE_411/blob/master/Homework/ECE411_Homework_2_rev_02.docx)
-
-[Homework_4](https://github.com/Brian1273/ECE_411/blob/master/Homework/Project_MetroKnome_rev_02.mpp)
-
-[Homework_5](https://github.com/Brian1273/ECE_411/blob/master/Homework
-/Vaccine%20system%20monitoring%20Homework_5.pptx.pdf)
-
-[Homework_6](https://github.com/Brian1273/ECE_411/blob/master/Homework/ECE411%20Homework_06_rev_02.docx)
+[Homework](https://github.com/Brian1273/ECE_411/blob/master/Homework)
 
 ---
 
