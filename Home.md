@@ -31,6 +31,8 @@ Proto_01
 ![Proto_01](https://github.com/Brian1273/ECE_411/blob/master/Project_Metronome/Images/Progress_Images/proto_01.jpg)
 
 
+Proto_02
+![Proto_02](https://github.com/Brian1273/ECE_411/blob/master/Project_Metronome/Images/Progress_Images/proto_02.jpg)
 
 
 Final Schematic Image:
