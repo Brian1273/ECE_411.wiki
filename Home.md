@@ -35,4 +35,10 @@ kpinenut@gmail.com
 
 [Board Layout]()
 
+[Test Plan]()
+
+[Bill of Materials]()
+
+[Project Presentation]()
+
 
