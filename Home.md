@@ -27,9 +27,9 @@ kpinenut@gmail.com
 
 ---
 
-[Project Proposal]()
+[Project Proposal](https://github.com/Brian1273/ECE_411/blob/master/Homework/ECE411ProjectProposal.docx)
 
-[Project Decision Matrix]()
+[Project Decision Matrix](https://github.com/Brian1273/ECE_411/blob/master/Homework/DecisionMatrixTemplate_ECE411.xlsx)
 
 [Schematic]()
 
