@@ -31,7 +31,7 @@ kpinenut@gmail.com
 
 [Project Decision Matrix](https://github.com/Brian1273/ECE_411/blob/master/Homework/DecisionMatrixTemplate_ECE411.xlsx)
 
-[Schematic]()
+[Schematic Image](https://github.com/Brian1273/ECE_411/blob/master/Project_Metronome/Schematics/MetroKnome%20Schematic.png)
 
 [Board Layout]()
 
