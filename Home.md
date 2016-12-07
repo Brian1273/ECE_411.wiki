@@ -33,7 +33,7 @@ kpinenut@gmail.com
 
 [Schematic Image](https://github.com/Brian1273/ECE_411/blob/master/Project_Metronome/Schematics/MetroKnome%20Schematic.png)
 
-[Board Layout]()
+[Board Layout](https://github.com/Brian1273/ECE_411/blob/master/Project_Metronome/Schematics/layout_image.PNG)
 
 [Test Plan]()
 
