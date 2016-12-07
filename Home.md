@@ -14,7 +14,7 @@ kpinenut@gmail.com
 
 ---
 
-[Homework](https://github.com/Brian1273/ECE_411/tree/master/Homework)
+[Homework Repo](https://github.com/Brian1273/ECE_411/tree/master/Homework)
 
 [Homework_2](https://github.com/Brian1273/ECE_411/blob/master/Homework/ECE411_Homework_2_rev_02.docx)
 
