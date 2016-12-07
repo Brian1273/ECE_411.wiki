@@ -25,4 +25,14 @@ kpinenut@gmail.com
 
 [Homework_6](https://github.com/Brian1273/ECE_411/blob/master/Homework/ECE411%20Homework_06_rev_02.docx)
 
+---
+
+[Project Proposal]()
+
+[Project Decision Matrix]()
+
+[Schematic]()
+
+[Board Layout]()
+
 
