@@ -12,5 +12,6 @@ kyle.johnson@pdx.edu
 Kam Robertson
 kpinenut@gmail.com
 
+---
 
 [Homework](https://github.com/Brian1273/ECE_411/tree/master/Homework)
