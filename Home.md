@@ -1,4 +1,4 @@
-Welcome to the ECE_411 wiki!
+#Welcome to the ECE_411 wiki!
 
 ECE411 practicum project: Project Metronome, Team#14
 
