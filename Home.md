@@ -37,7 +37,7 @@ kpinenut@gmail.com
 
 [Test Plan]()
 
-[Bill of Materials]()
+[Bill of Materials](https://github.com/Brian1273/ECE_411/blob/master/Project_Metronome/Parts_List/T14_METROKNOME_TotalBOM.xlsx)
 
 [Project Presentation]()
 
