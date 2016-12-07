@@ -1,5 +1,15 @@
 Welcome to the ECE_411 wiki!
-Project Metronome, Team#14
+
+ECE411 practicum project: Project Metronome, Team#14
+
+Objectives:
+
+Use an input device such as a sensor.
+Use an output device such as an LED or sound emitter.
+Use a micro-controller to manager the signals.
+
+All of these items are combined to create a metronome that is capable of pace setting and provides visual and auditory feedback.
+
 
 Team Members:  
 
