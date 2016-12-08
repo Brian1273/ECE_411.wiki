@@ -71,6 +71,6 @@ Final Board Layout Image:
 
 [Bill of Materials](https://github.com/Brian1273/ECE_411/blob/master/Project_Metronome/Parts_List/T14_METROKNOME_TotalBOM.xlsx)
 
-[Project Presentation]()
+[Project Presentation](https://github.com/Brian1273/ECE_411/blob/master/Project_Metronome/Documentation/ECE411%20Practicum%20Project%20Presentation.pptx)
 
 
