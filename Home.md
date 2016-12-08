@@ -67,7 +67,7 @@ Final Board Layout Image:
 ![Board Layout](https://github.com/Brian1273/ECE_411/blob/master/Project_Metronome/Schematics/layout_image.PNG)
 
 
-[Test Plan](https://github.com/Brian1273/ECE_411/blob/master/Homework/ECE411%20Homework_06_rev_03.docx)
+[Test Plan](https://github.com/Brian1273/ECE_411/blob/master/Homework/ECE411%20Homework_06_rev_04.docx)
 
 [Bill of Materials](https://github.com/Brian1273/ECE_411/blob/master/Project_Metronome/Parts_List/T14_METROKNOME_TotalBOM.xlsx)
 
